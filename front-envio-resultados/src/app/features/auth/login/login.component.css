@@ -176,37 +176,27 @@
 }
 
 .contact-btn {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
-  padding: 14px 18px;
-  border-radius: 10px;
+  gap: 6px;
+  color: var(--brand-700);
   font-size: 0.95rem;
-  font-weight: 600;
+  font-weight: 500;
   text-decoration: none;
-  transition: all 0.3s ease;
-  border: none;
   cursor: pointer;
-  flex: 1;
-  max-width: 100%;
+}
+
+.contact-btn span {
+  text-decoration: underline;
 }
 
 .contact-btn i {
-  font-size: 1.3rem;
+  font-size: 1.1rem;
 }
 
-.contact-btn--whatsapp {
-  background: linear-gradient(135deg, #25d366, #20ba5f);
-  color: #fff;
-  box-shadow: 0 6px 18px rgba(37, 211, 102, 0.45);
-  font-size: 1.05rem;
-}
-
-.contact-btn--whatsapp:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 8px 22px rgba(37, 211, 102, 0.55);
-  background: linear-gradient(135deg, #20ba5f, #1ca040);
+.contact-btn:hover {
+  color: var(--brand-500);
 }
 
 .contact-info {
