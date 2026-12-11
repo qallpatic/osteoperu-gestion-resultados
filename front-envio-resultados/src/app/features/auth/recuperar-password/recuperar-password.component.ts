@@ -4,6 +4,7 @@ import { RouterLink } from '@angular/router';
 import { HttpErrorResponse } from '@angular/common/http';
 
 import { AuthService } from '../../../core/auth/auth.service';
+import { BrandLockupComponent } from '../../../shared/brand-lockup/brand-lockup.component';
 
 /**
  * Vista publica para que un paciente solicite su clave por SMS. Pide el
@@ -14,7 +15,7 @@ import { AuthService } from '../../../core/auth/auth.service';
  */
 @Component({
   selector: 'app-recuperar-password',
-  imports: [FormsModule, RouterLink],
+  imports: [FormsModule, RouterLink, BrandLockupComponent],
   templateUrl: './recuperar-password.component.html',
   styleUrl: './recuperar-password.component.css',
 })
