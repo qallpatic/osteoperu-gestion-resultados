@@ -1,0 +1,53 @@
+:host {
+  display: block;
+  position: relative;
+  z-index: 1;
+  max-width: 100%;
+}
+
+.lockup {
+  --mark-h: clamp(68px, 7.6vw, 112px);
+  display: flex;
+  align-items: center;
+  gap: calc(var(--mark-h) * 0.16);
+  max-width: 100%;
+  filter: drop-shadow(0 6px 15px rgba(0, 0, 0, 0.25));
+}
+
+.lockup__marca {
+  height: var(--mark-h);
+  width: auto;
+  flex-shrink: 0;
+}
+
+.lockup__texto {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  color: #fff;
+}
+
+.lockup__nombre {
+  display: block;
+  height: calc(var(--mark-h) * 0.588);
+  width: auto;
+}
+
+.lockup__lema {
+  margin-top: calc(var(--mark-h) * 0.05);
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-size: calc(var(--mark-h) * 0.158);
+  font-weight: 800;
+  line-height: 1.2;
+  white-space: nowrap;
+  text-align: justify;
+  text-align-last: justify;
+}
+
+@media (max-width: 480px) {
+  .lockup {
+    --mark-h: clamp(48px, 17.5vw, 68px);
+    flex-direction: column;
+    gap: 14px;
+  }
+}

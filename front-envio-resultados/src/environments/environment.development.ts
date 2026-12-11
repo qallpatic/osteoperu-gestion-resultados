@@ -4,5 +4,5 @@
  */
 export const environment = {
   production: false,
-  apiBaseUrl: 'http://localhost:7090/back-envio-resultados-api',
+  apiBaseUrl: 'http://localhost:7090/osteoperu-api-resultados',
 };

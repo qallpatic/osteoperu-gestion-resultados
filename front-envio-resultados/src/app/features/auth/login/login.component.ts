@@ -4,10 +4,11 @@ import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { HttpErrorResponse } from '@angular/common/http';
 
 import { AuthService } from '../../../core/auth/auth.service';
+import { BrandLockupComponent } from '../../../shared/brand-lockup/brand-lockup.component';
 
 @Component({
   selector: 'app-login',
-  imports: [FormsModule, RouterLink],
+  imports: [FormsModule, RouterLink, BrandLockupComponent],
   templateUrl: './login.component.html',
   styleUrl: './login.component.css',
 })
